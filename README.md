@@ -3,7 +3,7 @@
 This repository contains an Artificial Neural Network (ANN) binary classification model developed to predict urban traffic congestion based on temporal, weather, environmental, and historical lag features. The model evaluates whether hourly traffic volume on a critical interstate highway will exceed a threshold of **2,000 vehicles**.
 
 ## 📌 Project Overview
-Urban traffic congestion leads to substantial economic loss, environmental pollution, and reduced quality of life[cite: 2]. This project leverages an Intelligent Transportation Systems (ITS) framework using a deep learning approach (Feed-Forward Multilayer Perceptron) to proactively forecast traffic jams.
+Urban traffic congestion leads to substantial economic loss, environmental pollution, and reduced quality of life. This project leverages an Intelligent Transportation Systems (ITS) framework using a deep learning approach (Feed-Forward Multilayer Perceptron) to proactively forecast traffic jams.
 
 - **Dataset:** Metro Interstate Traffic Volume Dataset (I-94 Interstate highway, between Minneapolis and St. Paul, MN, USA)
 - **Time Period:** October 2012 to May 2017
