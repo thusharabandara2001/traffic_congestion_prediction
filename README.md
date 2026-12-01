@@ -31,10 +31,10 @@ Evaluated on the test set (20% split):
 1. Clone this repository and install dependencies:
    ```bash
    pip install -r requirements.txt
-   ```[cite: 22]
+   ```
 2. Ensure the trained model and preprocessing artifacts (`traffic_classification_model.keras` and `scalers_and_features_classification.pkl`) are available (or run the training section first to generate them).
 3. Run the interactive prediction script:
    ```bash
    python trafficmodel.py
-   ```[cite: 19, 23]
+   ```
 4. Enter the requested temporal, weather, environmental, and 1–6 hour lagged traffic features when prompted to check whether a traffic jam (`> 2,000` vehicles/hr) is expected.
